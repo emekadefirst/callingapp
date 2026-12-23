@@ -1,0 +1,24 @@
+{
+  "name": "appcall-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "appCall: a lightweight, resilient one-to-one voice call for the web.",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "bun backend/index.ts",
+    "lint": "npm --prefix appCall run lint",
+    "typecheck": "bun run --cwd backend typecheck",
+    "test": "bun test appCall/src/lib backend/test",
+    "test:unit": "bun test appCall/src/lib",
+    "test:backend": "bun test backend/test",
+    "test:e2e": "node scripts/e2e.mjs",
+    "turn:lab": "node scripts/turn-relay.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "node-turn": "^0.0.6",
+    "playwright-core": "1.66.1"
+  }
+}

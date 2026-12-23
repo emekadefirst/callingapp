@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+appCall/node_modules/
+backend/node_modules/
+
+# Builds and test artifacts
+appCall/dist/
+appCall/dist-ssr/
+coverage/
+*.log
+docs/evidence/e2e-failure-*.png
+
+# Local environment and package caches
+.env
+.env.*
+!.env.example
+.npm-cache/
+.cache/
+*.tsbuildinfo
+
+# Editors and operating systems
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.swp
+
+# Ephemeral diagnostics
+.scratch-*

@@ -1,0 +1,188 @@
+{
+  "mediaFlow": {
+    "caller": {
+      "receivedKbps": 20.2,
+      "sentKbps": 20.4,
+      "inboundBytes": 7082,
+      "outboundBytes": 7688
+    },
+    "callee": {
+      "receivedKbps": 22.1,
+      "sentKbps": 22.6,
+      "inboundBytes": 12126,
+      "outboundBytes": 11637
+    }
+  },
+  "afterSignalingSocketResume": {
+    "recoveryMs": 647,
+    "samePeerConnections": true,
+    "sameRemoteSdp": true
+  },
+  "afterIceRestart": {
+    "caller": {
+      "receivedKbps": 26,
+      "sentKbps": 21.9,
+      "inboundBytes": 33390,
+      "outboundBytes": 33050
+    },
+    "callee": {
+      "receivedKbps": 24.2,
+      "sentKbps": 30.7,
+      "inboundBytes": 37905,
+      "outboundBytes": 39563
+    }
+  },
+  "afterSignalingRestart": {
+    "caller": {
+      "receivedKbps": 16.9,
+      "sentKbps": 18,
+      "inboundBytes": 3713,
+      "outboundBytes": 3822
+    },
+    "callee": {
+      "receivedKbps": 21.7,
+      "sentKbps": 21.5,
+      "inboundBytes": 8175,
+      "outboundBytes": 8033
+    }
+  },
+  "relayCall": {
+    "setupMs": 2276,
+    "relayUrl": "turn:192.168.100.9:3479?transport=udp",
+    "relayName": "node-turn (test-only UDP relay, not coturn)",
+    "iceTransportPolicy": "relay",
+    "selectedPath": {
+      "caller": {
+        "localType": "relay",
+        "remoteType": "relay",
+        "state": "succeeded",
+        "nominated": true
+      },
+      "callee": {
+        "localType": "relay",
+        "remoteType": "relay",
+        "state": "succeeded",
+        "nominated": true
+      }
+    },
+    "media": {
+      "caller": {
+        "receivedKbps": 19.5,
+        "sentKbps": 20.5,
+        "inboundBytes": 6858,
+        "outboundBytes": 7216
+      },
+      "callee": {
+        "receivedKbps": 21.6,
+        "sentKbps": 22.1,
+        "inboundBytes": 11568,
+        "outboundBytes": 11322
+      }
+    },
+    "impairment": {
+      "applied": {
+        "delayMs": 300,
+        "jitterMs": 40,
+        "lossPercent": 5
+      },
+      "degraded": {
+        "transitionMs": 7016,
+        "caller": {
+          "phase": "connected",
+          "profile": "Eco",
+          "quality": "poor",
+          "rttText": "630 ms"
+        },
+        "callee": {
+          "phase": "connected",
+          "profile": "Eco",
+          "quality": "poor",
+          "rttText": "677 ms"
+        },
+        "media": {
+          "caller": {
+            "receivedKbps": 12.4,
+            "sentKbps": 12.5,
+            "inboundBytes": 30945,
+            "outboundBytes": 30201
+          },
+          "callee": {
+            "receivedKbps": 12.7,
+            "sentKbps": 11.7,
+            "inboundBytes": 30781,
+            "outboundBytes": 34473
+          }
+        }
+      },
+      "cleared": {
+        "delayMs": 0,
+        "jitterMs": 0,
+        "lossPercent": 0
+      },
+      "recovered": {
+        "transitionMs": 15904,
+        "caller": {
+          "phase": "connected",
+          "profile": "Balanced",
+          "quality": "good",
+          "rttText": "3 ms"
+        },
+        "callee": {
+          "phase": "connected",
+          "profile": "Balanced",
+          "quality": "good",
+          "rttText": "2 ms"
+        },
+        "media": {
+          "caller": {
+            "receivedKbps": 20.6,
+            "sentKbps": 22.4,
+            "inboundBytes": 66677,
+            "outboundBytes": 61730
+          },
+          "callee": {
+            "receivedKbps": 22,
+            "sentKbps": 22.4,
+            "inboundBytes": 65333,
+            "outboundBytes": 72491
+          }
+        }
+      }
+    }
+  },
+  "capturedAt": "2026-12-23T14:00:23.360Z",
+  "passed": true,
+  "roomIdLength": 12,
+  "setupMs": 447,
+  "signalingSocketDropRecoveryMs": 647,
+  "iceRestartTestElapsedMs": 1321,
+  "iceRecoveryAfterRestoreMs": 6,
+  "signalingRestartRecoveryMs": 712,
+  "relaySetupMs": 2276,
+  "relayDegradationMs": 7016,
+  "relayProfileRecoveryMs": 15904,
+  "screenshots": [
+    "docs/screenshots/landing-mobile.png",
+    "docs/screenshots/landing.png",
+    "docs/screenshots/call-waiting.png",
+    "docs/screenshots/call-connected.png",
+    "docs/screenshots/call-mobile.png",
+    "docs/screenshots/call-relay.png"
+  ],
+  "browser": "159.0.8154.113",
+  "tests": {
+    "lobbyDesktopAndMobileLayout": "pass",
+    "roomCreationAndInviteClipboard": "pass",
+    "twoContextAudioFlow": "pass",
+    "profileStartsBalanced": "pass",
+    "muteSenderTrack": "pass",
+    "signalingSocketDropResumesWithoutRenegotiation": "pass",
+    "faultInjectedIceRestartOnSamePeerConnection": "pass",
+    "signalingRestartRecoveryWithRenegotiation": "pass",
+    "relayOnlyCallThroughTurn": "pass",
+    "relayImpairmentDegradesAndRecoversAdaptiveProfile": "pass",
+    "explicitHangupAndPeerLeftState": "pass",
+    "peerConnectionTrackAndSocketCleanup": "pass",
+    "unexpectedBrowserErrors": 0
+  }
+}

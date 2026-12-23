@@ -1,0 +1,111 @@
+:root {
+  --paper: #f2eee4;
+  --paper-deep: #e8e2d4;
+  --ink: #13261f;
+  --ink-soft: #3c4c44;
+  --muted: #667168;
+  --line: rgba(19, 38, 31, 0.13);
+  --line-strong: rgba(19, 38, 31, 0.22);
+  --pine: #1a5144;
+  --pine-bright: #28705d;
+  --cream: #f8f4e9;
+  --lime: #d7f38d;
+  --coral: #e66f5a;
+  --amber: #dca44c;
+  --danger: #b84d3e;
+  --font-sans: Aptos, 'Segoe UI Variable Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: Georgia, Cambria, 'Times New Roman', serif;
+  --font-mono: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+
+  color-scheme: light;
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--paper);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  color: var(--cream);
+  background: var(--pine);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus-ring, #2a7b64);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.clipboard-fallback {
+  position: fixed;
+  top: 0;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.noscript-note {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  left: 16px;
+  z-index: 20;
+  padding: 14px 18px;
+  color: #fff7ed;
+  background: var(--danger);
+  border-radius: 14px;
+  font-size: 14px;
+  text-align: center;
+}
